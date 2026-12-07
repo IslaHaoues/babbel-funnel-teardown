@@ -2,6 +2,8 @@
 
 A conversion audit of Babbel's US web subscription funnel for Spanish learners, from a Meta ad to checkout. Captured on an iPhone on 6 December 2026.
 
+> **Part of a three-project experimentation series:** **1. Find the problem: funnel teardown** (this one) → [2. Test a fix: live A/B test](https://github.com/IslaHaoues/parlivo_ab_test) → [3. Read the result: A/B test analysis](https://github.com/IslaHaoues/landing-page-ab-test-analysis) · [All projects](https://github.com/IslaHaoues)
+
 **Full report:** [Babbel-Funnel-Teardown.pdf](Babbel-Funnel-Teardown.pdf)
 
 ![Five key screens of the funnel: landing, quiz, email, paywall, checkout](images/funnel_overview.png)
@@ -35,6 +37,8 @@ Add a short "Your Spanish plan" summary above the plans that reflects the learne
 - **Primary metric:** purchase rate per paywall viewer
 - **Guardrails:** refund requests, checkout errors, page load time
 - **Sample size:** about 31,250 users per group (62,500 total) to detect a 10% relative lift, at 5% significance and 80% power. That's about 3 full weeks at an assumed 25,000 paywall viewers a week.
+
+I then built a version of this idea as a working test: a plan preview on a live landing page, with a 50/50 split and tracking. See [Parlivo: live A/B test](https://github.com/IslaHaoues/parlivo_ab_test).
 
 ## What I would test next
 

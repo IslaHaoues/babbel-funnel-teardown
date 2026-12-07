@@ -21,7 +21,7 @@ Subscription apps sell through web funnels: ad → landing page → quiz → pay
 
 ## What I found
 
-The quiz is well built (progress bar, easy answers, reviews matched to my answers). Most friction sits after it:
+The full report lists 12 friction points and 5 things the funnel does well. The quiz is well built (progress bar, easy answers, reviews matched to my answers). Most friction sits after it, and these are the four biggest problems:
 
 1. **The paywall ignores the quiz.** It reflects none of my answers (travel, conversational, 30 minutes a day).
 2. **Account creation comes before the price.** Name, email and password take three screens, and splitting email and password triggered an iPhone password pop-up.
